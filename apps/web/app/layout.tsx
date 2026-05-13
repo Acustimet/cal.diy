@@ -1,6 +1,6 @@
-import { getLocale } from "@closedate/features/auth/lib/getLocale";
-import { loadTranslations } from "@closedate/i18n/server";
-import { IconSprites } from "@closedate/ui/components/icon";
+import { getLocale } from "@calcom/features/auth/lib/getLocale";
+import { loadTranslations } from "@calcom/i18n/server";
+import { IconSprites } from "@calcom/ui/components/icon";
 import { buildLegacyRequest } from "@lib/buildLegacyCtx";
 import { dir } from "i18next";
 import { Inter } from "next/font/google";
@@ -32,7 +32,7 @@ export const viewport = {
   themeColor: [
     {
       media: "(prefers-color-scheme: light)",
-      color: "#F7F8FA",
+      color: "#f9fafb",
     },
     {
       media: "(prefers-color-scheme: dark)",
@@ -75,6 +75,13 @@ export const metadata = {
   robots: {
     index: true,
     follow: true,
+  },
+  description: "Closedate — scheduling built for closing. Outbound sales teams book more meetings with less work.",
+  openGraph: {
+    title: "Closedate",
+    description: "Scheduling built for closing. Built for outbound SDR and BDR teams.",
+    siteName: "Closedate",
+    type: "website",
   },
 };
 
