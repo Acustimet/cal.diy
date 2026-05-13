@@ -246,12 +246,12 @@
   --cal-bg-inverted: hsla(210, 30%, 4%, 1);
 
   /* Background Primary */
-  --cal-bg-primary: hsla(214, 30%, 16%, 1);
+  --cal-bg-primary: hsla(211, 80%, 28%, 1);  /* Closedate primary */
   --cal-bg-primary-emphasis: hsla(220, 6%, 25%, 1);
   --cal-bg-primary-muted: hsla(220, 14%, 94%, 1);
 
   /* Background Brand */
-  --cal-bg-brand: hsla(214, 30%, 16%, 1);
+  --cal-bg-brand: hsla(211, 80%, 28%, 1);  /* Closedate primary */
   --cal-bg-brand-emphasis: hsla(220, 6%, 25%, 1);
   --cal-bg-brand-muted: hsla(220, 14%, 94%, 1);
 
@@ -329,8 +329,8 @@
   --cal-text-error: hsla(0, 63%, 31%, 1);
 
   /* Brand */
-  --cal-brand: hsla(221, 39%, 11%, 1);
-  --cal-brand-emphasis: hsla(0, 0%, 6%, 1);
+  --cal-brand: hsla(211, 80%, 28%, 1);  /* Closedate primary #0F4C81 */
+  --cal-brand-emphasis: hsla(211, 80%, 22%, 1);  /* Closedate primary-dark */
   --cal-brand-text: hsla(0, 0%, 100%, 1);
 
   /* Box Shadows */

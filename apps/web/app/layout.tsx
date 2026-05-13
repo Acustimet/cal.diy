@@ -1,6 +1,6 @@
-import { getLocale } from "@calcom/features/auth/lib/getLocale";
-import { loadTranslations } from "@calcom/i18n/server";
-import { IconSprites } from "@calcom/ui/components/icon";
+import { getLocale } from "@closedate/features/auth/lib/getLocale";
+import { loadTranslations } from "@closedate/i18n/server";
+import { IconSprites } from "@closedate/ui/components/icon";
 import { buildLegacyRequest } from "@lib/buildLegacyCtx";
 import { dir } from "i18next";
 import { Inter } from "next/font/google";
@@ -32,7 +32,7 @@ export const viewport = {
   themeColor: [
     {
       media: "(prefers-color-scheme: light)",
-      color: "#f9fafb",
+      color: "#F7F8FA",
     },
     {
       media: "(prefers-color-scheme: dark)",
@@ -68,8 +68,8 @@ export const metadata = {
     "application-TileColor": "#ff0000",
   },
   twitter: {
-    site: "@calcom",
-    creator: "@calcom",
+    site: "@closedate",
+    creator: "@closedate",
     card: "summary_large_image",
   },
   robots: {
